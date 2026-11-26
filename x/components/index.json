@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "namespace": "cn.android.x",
+  "hostPackage": "com.tencent.mm",
+  "hostCode": 3220,
+  "hostVersion": "8.0.80",
+  "entries": [
+    {
+      "role": "carrier",
+      "path": "x/components/671a9a8ba032764c7f7a8818a0db3d137c8cc39345fb0aeb512abff21f93fdd5.apk",
+      "bytes": 4106394,
+      "sha256": "671a9a8ba032764c7f7a8818a0db3d137c8cc39345fb0aeb512abff21f93fdd5"
+    },
+    {
+      "role": "components",
+      "path": "x/components/b6f43d16ede39e2083c57c828f3045a971be87faa806ffa690171afc4c6f5e32.zip",
+      "bytes": 4189068,
+      "sha256": "b6f43d16ede39e2083c57c828f3045a971be87faa806ffa690171afc4c6f5e32"
+    },
+    {
+      "role": "core",
+      "path": "x/components/c19f73b7b71e388efb435804dbd92e9bcd5b9ecd478cdd7af09c31f38cabc087.dex",
+      "bytes": 871900,
+      "sha256": "c19f73b7b71e388efb435804dbd92e9bcd5b9ecd478cdd7af09c31f38cabc087"
+    }
+  ],
+  "originalFileBytesPreserved": true,
+  "licenseDatabaseBundled": false,
+  "preferencesDatabaseBundled": false
+}
