@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "targetPackage": "com.tencent.mm",
+  "targetVersionName": "8.0.80",
+  "targetVersionCode": 3220,
+  "path": "x/components/66bd3718ed5c3d51e4d2489f4879f1fd491cebf9d5ee9bb5ae15de3a32a42d0b.db",
+  "bytes": 86016,
+  "sha256": "66bd3718ed5c3d51e4d2489f4879f1fd491cebf9d5ee9bb5ae15de3a32a42d0b",
+  "rows": 284,
+  "databaseVersion": 1,
+  "originalImportVersion": 2,
+  "originalEncryptInput": false,
+  "originalBytesPreserved": true,
+  "originalGuardPreserved": true,
+  "originalAccountProducerPreserved": true,
+  "automaticLicenseGrant": false,
+  "completeSourceSubmittedByOriginalImporter": true,
+  "businessAccepted": false
+}
